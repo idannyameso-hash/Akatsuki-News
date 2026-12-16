@@ -1,0 +1,574 @@
+{
+  "preset_info": {
+    "archive": null,
+    "author": "Akatsuki News",
+    "description": "Aged Japanese newspaper collage in the Akatsuki palette (parchment / ink / red). 4x8 portrait. RSS-driven headlines.",
+    "email": "",
+    "features": "",
+    "pflags": 0,
+    "height": 500,
+    "locked": false,
+    "release": 377435216,
+    "title": "AkatsukiNews",
+    "version": 13,
+    "width": 250,
+    "xscreens": 0,
+    "yscreens": 0
+  },
+  "preset_root": {
+    "internal_type": "RootLayerModule",
+    "globals_list": {
+      "c_paper": {
+        "index": 1,
+        "type": "COLOR",
+        "title": "paper",
+        "value": "#FFCFC2A8"
+      },
+      "c_ink": {
+        "index": 2,
+        "type": "COLOR",
+        "title": "ink",
+        "value": "#FF1C1A17"
+      },
+      "c_red": {
+        "index": 3,
+        "type": "COLOR",
+        "title": "red",
+        "value": "#FFA32A2E"
+      },
+      "c_rule": {
+        "index": 4,
+        "type": "COLOR",
+        "title": "rule",
+        "value": "#591C1A17"
+      },
+      "feed_url": {
+        "index": 5,
+        "type": "TEXT",
+        "title": "feed_url",
+        "value": "https://www.japantimes.co.jp/feed/"
+      }
+    },
+    "viewgroup_items": [
+      {
+        "internal_type": "ShapeModule",
+        "internal_title": "01 Base (parchment)",
+        "shape_type": "RECT",
+        "shape_width": 250.0,
+        "shape_height": 500.0,
+        "shape_corners": 6.0,
+        "internal_toggles": {
+          "paint_color": 100
+        },
+        "internal_globals": {
+          "paint_color": "c_paper"
+        },
+        "paint_color": "#FFCFC2A8",
+        "position_anchor": "TOPLEFT",
+        "position_offset_x": 0.0,
+        "position_offset_y": 0.0
+      },
+      {
+        "internal_type": "ShapeModule",
+        "internal_title": "01b Frame (2dp ink)",
+        "shape_type": "RECT",
+        "shape_width": 250.0,
+        "shape_height": 500.0,
+        "shape_corners": 6.0,
+        "paint_style": "STROKE",
+        "paint_stroke": 2.0,
+        "internal_toggles": {
+          "paint_color": 100
+        },
+        "internal_globals": {
+          "paint_color": "c_ink"
+        },
+        "paint_color": "#FF1C1A17",
+        "position_anchor": "TOPLEFT",
+        "position_offset_x": 0.0,
+        "position_offset_y": 0.0
+      },
+      {
+        "internal_type": "ShapeModule",
+        "internal_title": "02 Side strip",
+        "shape_type": "RECT",
+        "shape_width": 54.0,
+        "shape_height": 500.0,
+        "shape_corners": 6.0,
+        "internal_toggles": {
+          "paint_color": 100
+        },
+        "internal_globals": {
+          "paint_color": "c_ink"
+        },
+        "paint_color": "#FF1C1A17",
+        "position_anchor": "TOPLEFT",
+        "position_offset_x": 0.0,
+        "position_offset_y": 0.0
+      },
+      {
+        "internal_type": "OverlapLayerModule",
+        "internal_title": "03 Vertical 忍の意志",
+        "position_anchor": "CENTER",
+        "position_offset_x": -98.0,
+        "position_offset_y": -128.0,
+        "config_rotate_mode": "MANUAL",
+        "config_rotate_offset": 90.0,
+        "viewgroup_items": [
+          {
+            "internal_type": "TextModule",
+            "text_expression": "忍の意志",
+            "text_family": "kfile://org.kustom.provider/fonts/NotoSerifJP-Black.otf",
+            "text_size": 26.0,
+            "text_align": "CENTER",
+            "internal_toggles": {
+              "paint_color": 100
+            },
+            "internal_globals": {
+              "paint_color": "c_paper"
+            },
+            "paint_color": "#FFCFC2A8"
+          }
+        ]
+      },
+      {
+        "internal_type": "OverlapLayerModule",
+        "internal_title": "04 Vertical date",
+        "position_anchor": "CENTER",
+        "position_offset_x": -98.0,
+        "position_offset_y": 29.0,
+        "config_rotate_mode": "MANUAL",
+        "config_rotate_offset": 90.0,
+        "viewgroup_items": [
+          {
+            "internal_type": "TextModule",
+            "text_expression": "$tc(up, 東京 · $df(EEE dd MMM)$)$",
+            "text_family": "kfile://org.kustom.provider/fonts/NotoSerifJP-Black.otf",
+            "text_size": 11.0,
+            "text_align": "CENTER",
+            "internal_toggles": {
+              "paint_color": 100
+            },
+            "internal_globals": {
+              "paint_color": "c_paper"
+            },
+            "paint_color": "#FFCFC2A8"
+          }
+        ]
+      },
+      {
+        "internal_type": "BitmapModule",
+        "internal_title": "05 Cloud top-right",
+        "bitmap_bitmap": "kfile://org.kustom.provider/bitmaps/IMG0d2c4f8c8dbbde033a0ff3a142dd044d",
+        "bitmap_width": 96.0,
+        "position_anchor": "TOPRIGHT",
+        "position_offset_x": 40.0,
+        "position_offset_y": -18.0
+      },
+      {
+        "internal_type": "TextModule",
+        "internal_title": "06 Masthead 暁",
+        "text_expression": "暁",
+        "text_family": "kfile://org.kustom.provider/fonts/NotoSerifJP-Black.otf",
+        "text_size": 40.0,
+        "text_align": "LEFT",
+        "internal_toggles": {
+          "paint_color": 100
+        },
+        "internal_globals": {
+          "paint_color": "c_ink"
+        },
+        "paint_color": "#FF1C1A17",
+        "position_anchor": "TOPLEFT",
+        "position_offset_x": 66.0,
+        "position_offset_y": 4.0,
+        "internal_events": [
+          {
+            "type": "SINGLE_TAP",
+            "action": "KUSTOM_ACTION",
+            "kustom_action": "TEXT_UPDATE"
+          }
+        ]
+      },
+      {
+        "internal_type": "TextModule",
+        "internal_title": "06 Masthead NEWS",
+        "text_expression": "NEWS",
+        "text_family": "kfile://org.kustom.provider/fonts/NotoSerifJP-Black.otf",
+        "text_size": 13.0,
+        "text_align": "LEFT",
+        "internal_toggles": {
+          "paint_color": 100
+        },
+        "internal_globals": {
+          "paint_color": "c_ink"
+        },
+        "paint_color": "#FF1C1A17",
+        "position_anchor": "TOPLEFT",
+        "position_offset_x": 112.0,
+        "position_offset_y": 12.0
+      },
+      {
+        "internal_type": "TextModule",
+        "internal_title": "06 Masthead DAILY EDITION",
+        "text_expression": "DAILY EDITION",
+        "text_family": "kfile://org.kustom.provider/fonts/NotoSerifJP-Black.otf",
+        "text_size": 10.0,
+        "text_align": "LEFT",
+        "internal_toggles": {
+          "paint_color": 100
+        },
+        "internal_globals": {
+          "paint_color": "c_red"
+        },
+        "paint_color": "#FFA32A2E",
+        "position_anchor": "TOPLEFT",
+        "position_offset_x": 112.0,
+        "position_offset_y": 28.0
+      },
+      {
+        "internal_type": "ShapeModule",
+        "internal_title": "07 Rule top (2dp)",
+        "shape_type": "RECT",
+        "shape_width": 172.0,
+        "shape_height": 2.0,
+        "internal_toggles": {
+          "paint_color": 100
+        },
+        "internal_globals": {
+          "paint_color": "c_ink"
+        },
+        "paint_color": "#FF1C1A17",
+        "position_anchor": "TOPLEFT",
+        "position_offset_x": 66.0,
+        "position_offset_y": 54.0
+      },
+      {
+        "internal_type": "ShapeModule",
+        "internal_title": "07 Rule bottom (0.5dp)",
+        "shape_type": "RECT",
+        "shape_width": 172.0,
+        "shape_height": 0.5,
+        "internal_toggles": {
+          "paint_color": 100
+        },
+        "internal_globals": {
+          "paint_color": "c_ink"
+        },
+        "paint_color": "#FF1C1A17",
+        "position_anchor": "TOPLEFT",
+        "position_offset_x": 66.0,
+        "position_offset_y": 59.0
+      },
+      {
+        "internal_type": "TextModule",
+        "internal_title": "08 Index 01",
+        "text_expression": "01",
+        "text_family": "kfile://org.kustom.provider/fonts/NotoSerifJP-Black.otf",
+        "text_size": 11.0,
+        "text_align": "LEFT",
+        "internal_toggles": {
+          "paint_color": 100
+        },
+        "internal_globals": {
+          "paint_color": "c_red"
+        },
+        "paint_color": "#FFA32A2E",
+        "position_anchor": "TOPLEFT",
+        "position_offset_x": 66.0,
+        "position_offset_y": 68.0
+      },
+      {
+        "internal_type": "TextModule",
+        "internal_title": "08 Headline 1 (featured)",
+        "text_expression": "$wg(gv(feed_url), rss, 0, title)$",
+        "text_family": "kfile://org.kustom.provider/fonts/NotoSerifJP-Black.otf",
+        "text_size": 14.0,
+        "text_align": "LEFT",
+        "text_size_type": "FIXED_WIDTH",
+        "text_width": 150.0,
+        "text_lines": 3.0,
+        "internal_toggles": {
+          "paint_color": 100
+        },
+        "internal_globals": {
+          "paint_color": "c_ink"
+        },
+        "paint_color": "#FF1C1A17",
+        "position_anchor": "TOPLEFT",
+        "position_offset_x": 88.0,
+        "position_offset_y": 64.0,
+        "internal_events": [
+          {
+            "type": "SINGLE_TAP",
+            "action": "OPEN_LINK",
+            "url": "$wg(gv(feed_url), rss, 0, link)$"
+          }
+        ]
+      },
+      {
+        "internal_type": "ShapeModule",
+        "internal_title": "09 Rule A",
+        "shape_type": "RECT",
+        "shape_width": 172.0,
+        "shape_height": 1.0,
+        "internal_toggles": {
+          "paint_color": 100
+        },
+        "internal_globals": {
+          "paint_color": "c_rule"
+        },
+        "paint_color": "#591C1A17",
+        "position_anchor": "TOPLEFT",
+        "position_offset_x": 66.0,
+        "position_offset_y": 132.0
+      },
+      {
+        "internal_type": "TextModule",
+        "internal_title": "09 Index 02",
+        "text_expression": "02",
+        "text_family": "kfile://org.kustom.provider/fonts/NotoSerifJP-Black.otf",
+        "text_size": 11.0,
+        "text_align": "LEFT",
+        "internal_toggles": {
+          "paint_color": 100
+        },
+        "internal_globals": {
+          "paint_color": "c_red"
+        },
+        "paint_color": "#FFA32A2E",
+        "position_anchor": "TOPLEFT",
+        "position_offset_x": 66.0,
+        "position_offset_y": 142.0
+      },
+      {
+        "internal_type": "TextModule",
+        "internal_title": "09 Headline 2",
+        "text_expression": "$wg(gv(feed_url), rss, 1, title)$",
+        "text_family": "kfile://org.kustom.provider/fonts/NotoSerifJP-Black.otf",
+        "text_size": 12.0,
+        "text_align": "LEFT",
+        "text_size_type": "FIXED_WIDTH",
+        "text_width": 150.0,
+        "text_lines": 2.0,
+        "internal_toggles": {
+          "paint_color": 100
+        },
+        "internal_globals": {
+          "paint_color": "c_ink"
+        },
+        "paint_color": "#FF1C1A17",
+        "position_anchor": "TOPLEFT",
+        "position_offset_x": 88.0,
+        "position_offset_y": 138.0,
+        "internal_events": [
+          {
+            "type": "SINGLE_TAP",
+            "action": "OPEN_LINK",
+            "url": "$wg(gv(feed_url), rss, 1, link)$"
+          }
+        ]
+      },
+      {
+        "internal_type": "ShapeModule",
+        "internal_title": "09 Rule B",
+        "shape_type": "RECT",
+        "shape_width": 172.0,
+        "shape_height": 1.0,
+        "internal_toggles": {
+          "paint_color": 100
+        },
+        "internal_globals": {
+          "paint_color": "c_rule"
+        },
+        "paint_color": "#591C1A17",
+        "position_anchor": "TOPLEFT",
+        "position_offset_x": 66.0,
+        "position_offset_y": 176.0
+      },
+      {
+        "internal_type": "TextModule",
+        "internal_title": "09 Index 03",
+        "text_expression": "03",
+        "text_family": "kfile://org.kustom.provider/fonts/NotoSerifJP-Black.otf",
+        "text_size": 11.0,
+        "text_align": "LEFT",
+        "internal_toggles": {
+          "paint_color": 100
+        },
+        "internal_globals": {
+          "paint_color": "c_red"
+        },
+        "paint_color": "#FFA32A2E",
+        "position_anchor": "TOPLEFT",
+        "position_offset_x": 66.0,
+        "position_offset_y": 186.0
+      },
+      {
+        "internal_type": "TextModule",
+        "internal_title": "09 Headline 3",
+        "text_expression": "$wg(gv(feed_url), rss, 2, title)$",
+        "text_family": "kfile://org.kustom.provider/fonts/NotoSerifJP-Black.otf",
+        "text_size": 12.0,
+        "text_align": "LEFT",
+        "text_size_type": "FIXED_WIDTH",
+        "text_width": 150.0,
+        "text_lines": 2.0,
+        "internal_toggles": {
+          "paint_color": 100
+        },
+        "internal_globals": {
+          "paint_color": "c_ink"
+        },
+        "paint_color": "#FF1C1A17",
+        "position_anchor": "TOPLEFT",
+        "position_offset_x": 88.0,
+        "position_offset_y": 182.0,
+        "internal_events": [
+          {
+            "type": "SINGLE_TAP",
+            "action": "OPEN_LINK",
+            "url": "$wg(gv(feed_url), rss, 2, link)$"
+          }
+        ]
+      },
+      {
+        "internal_type": "ShapeModule",
+        "internal_title": "10 Quote panel",
+        "shape_type": "RECT",
+        "shape_width": 92.0,
+        "shape_height": 126.0,
+        "paint_style": "STROKE",
+        "paint_stroke": 1.0,
+        "internal_toggles": {
+          "paint_color": 100
+        },
+        "internal_globals": {
+          "paint_color": "c_ink"
+        },
+        "paint_color": "#FF1C1A17",
+        "position_anchor": "TOPLEFT",
+        "position_offset_x": 88.0,
+        "position_offset_y": 226.0
+      },
+      {
+        "internal_type": "OverlapLayerModule",
+        "internal_title": "10 Quote text",
+        "position_anchor": "CENTER",
+        "position_offset_x": 9.0,
+        "position_offset_y": 39.0,
+        "config_rotate_mode": "MANUAL",
+        "config_rotate_offset": 90.0,
+        "viewgroup_items": [
+          {
+            "internal_type": "TextModule",
+            "text_expression": "夢は、終わらない",
+            "text_family": "kfile://org.kustom.provider/fonts/NotoSerifJP-Black.otf",
+            "text_size": 15.0,
+            "text_align": "CENTER",
+            "internal_toggles": {
+              "paint_color": 100
+            },
+            "internal_globals": {
+              "paint_color": "c_ink"
+            },
+            "paint_color": "#FF1C1A17"
+          }
+        ]
+      },
+      {
+        "internal_type": "TextModule",
+        "internal_title": "09b Index 04",
+        "text_expression": "04",
+        "text_family": "kfile://org.kustom.provider/fonts/NotoSerifJP-Black.otf",
+        "text_size": 11.0,
+        "text_align": "LEFT",
+        "internal_toggles": {
+          "paint_color": 100
+        },
+        "internal_globals": {
+          "paint_color": "c_red"
+        },
+        "paint_color": "#FFA32A2E",
+        "position_anchor": "TOPLEFT",
+        "position_offset_x": 66.0,
+        "position_offset_y": 360.0
+      },
+      {
+        "internal_type": "TextModule",
+        "internal_title": "09b Headline 4",
+        "text_expression": "$wg(gv(feed_url), rss, 3, title)$",
+        "text_family": "kfile://org.kustom.provider/fonts/NotoSerifJP-Black.otf",
+        "text_size": 12.0,
+        "text_align": "LEFT",
+        "text_size_type": "FIXED_WIDTH",
+        "text_width": 150.0,
+        "text_lines": 2.0,
+        "internal_toggles": {
+          "paint_color": 100
+        },
+        "internal_globals": {
+          "paint_color": "c_ink"
+        },
+        "paint_color": "#FF1C1A17",
+        "position_anchor": "TOPLEFT",
+        "position_offset_x": 88.0,
+        "position_offset_y": 356.0,
+        "internal_events": [
+          {
+            "type": "SINGLE_TAP",
+            "action": "OPEN_LINK",
+            "url": "$wg(gv(feed_url), rss, 3, link)$"
+          }
+        ]
+      },
+      {
+        "internal_type": "BitmapModule",
+        "internal_title": "11 Seal ring",
+        "bitmap_bitmap": "kfile://org.kustom.provider/bitmaps/IMG5d262624e717cba9a2e78917b62c8bfd",
+        "bitmap_width": 96.0,
+        "position_anchor": "TOPLEFT",
+        "position_offset_x": 146.0,
+        "position_offset_y": 396.0
+      },
+      {
+        "internal_type": "TextModule",
+        "internal_title": "11 Seal 暁",
+        "text_expression": "暁",
+        "text_family": "kfile://org.kustom.provider/fonts/NotoSerifJP-Black.otf",
+        "text_size": 40.0,
+        "text_align": "CENTER",
+        "text_width": 96.0,
+        "text_size_type": "FIXED_WIDTH",
+        "internal_toggles": {
+          "paint_color": 100
+        },
+        "internal_globals": {
+          "paint_color": "c_red"
+        },
+        "paint_color": "#FFA32A2E",
+        "position_anchor": "TOPLEFT",
+        "position_offset_x": 146.0,
+        "position_offset_y": 424.0
+      },
+      {
+        "internal_type": "BitmapModule",
+        "internal_title": "12 Cloud bottom-left",
+        "bitmap_bitmap": "kfile://org.kustom.provider/bitmaps/IMG0d2c4f8c8dbbde033a0ff3a142dd044d",
+        "bitmap_width": 120.0,
+        "position_anchor": "BOTTOMLEFT",
+        "position_offset_x": -30.0,
+        "position_offset_y": 30.0
+      },
+      {
+        "internal_type": "BitmapModule",
+        "internal_title": "13 Paper grain",
+        "bitmap_bitmap": "kfile://org.kustom.provider/bitmaps/IMGf775b4ad584b9f6f29cbd1aeb42fbe40",
+        "bitmap_width": 250.0,
+        "position_anchor": "TOPLEFT",
+        "position_offset_x": 0.0,
+        "position_offset_y": 0.0
+      }
+    ]
+  }
+}
